@@ -102,3 +102,28 @@ Outstanding work:
 - Complete the historical EURUSD zone-identification exercise.
 
 Next step: Complete the Module 03 practical exercise before developing or testing support-and-resistance entry rules.
+
+## LR-005 — Liquidity and Market Behaviour
+
+Date: 2026-12-02
+Module: 04 — Liquidity and Market Behaviour
+Evidence status: LEARNING
+
+Record: learning/module-04-liquidity-and-market-behaviour.md
+
+Progress:
+- Completed the ten planned lessons on liquidity and market behaviour.
+- Studied equal highs and lows, potential buy-side and sell-side liquidity, sweeps and failed breakouts.
+- Examined market structure shifts, pullbacks, retests and failed structural developments.
+- Practised evaluating confluence without double-counting correlated evidence.
+- Applied the established Monthly-to-M5 top-down methodology.
+- Completed all ten learning exercises and the additional retest assessment.
+- Documented limitations and unresolved questions requiring further research and testing.
+
+Outstanding work:
+- Develop consistent swing-identification and structural-break rules.
+- Define candle-close and wick criteria.
+- Establish explicit invalidation conditions.
+- Conduct historical sampling and forward observation before making strategy claims.
+
+Next step: Module 05 — Breakouts, False Breakouts, Pullbacks and Retests.
