@@ -103,6 +103,21 @@ Outstanding work:
 
 Next step: Complete the Module 03 practical exercise before developing or testing support-and-resistance entry rules.
 
+## LR-004 — Supplementary Volume Profile Foundations and Practical Application
+
+Date: 2026-11-20
+Module: Supplementary — Volume Profile
+Evidence status: LEARNING
+
+Record: Supplementary study (referenced in LR-005)
+
+Progress:
+- Studied supplementary volume profile concepts (Value Area, Point of Control, High and Low Volume Nodes).
+- Examined how volume distribution provides supplementary context around support and resistance zones.
+- Established that volume profile is subordinate to price action and market structure rather than a core module.
+
+Next step: Proceed to Module 04 — Liquidity and Market Behaviour.
+
 ## LR-005 — Liquidity and Market Behaviour
 
 Date: 2026-12-02
