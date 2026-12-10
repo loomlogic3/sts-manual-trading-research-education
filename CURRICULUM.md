@@ -1,111 +1,153 @@
 # STS Manual Forex Trading Curriculum
 
 Status: LEARNING
-Version: 0.1
+Version: 0.2
+Initiative: STS Manual Trading Research & Education
+Guiding Principle: Before you add power, add more control.
 
-## Learning approach
+## Learning Approach & Progression Gates
 
-Progress from foundations to practical analysis, risk management,
-testing, and responsible education.
+Progress sequentially from foundations to structural analysis, trade planning, risk control, testing, and responsible education.
 
-No module should be treated as proof of profitability.
+- **Control Gate 1 (Foundations -> Structure):** Complete Module 01 math and risk-to-reward exercises before analyzing chart setups.
+- **Control Gate 2 (Analysis -> Planning):** Complete Modules 02–05 and resolve core structural/invalidation definitions before drafting strategy rules.
+- **Control Gate 3 (Planning -> Testing):** Complete Module 06 (Trade Planning) and Module 07 (Risk Management) before running formal historical or forward tests in Module 09.
+- **Control Gate 4 (Testing -> Teaching):** Complete Module 09 evidence review and satisfy `PUBLICATION-STANDARDS.md` before publishing educational claims in Module 10.
+
+No module, exercise, or single trade observation may be treated as proof of profitability.
+
+---
+
+## Curriculum Index & Record Status
+
+| Module | Title | Learning Record | Status |
+| :--- | :--- | :--- | :--- |
+| 01 | Trading Foundations and Mathematics | `LR-001` | Documented (`LEARNING`) |
+| 02 | Market Structure | `LR-002` | Documented (`LEARNING`) |
+| 03 | Support and Resistance | `LR-003` | Exercise Pending (`LEARNING`) |
+| Supp. | Volume Profile Foundations (Supplementary) | `LR-004` | Referenced (`LEARNING`) |
+| 04 | Liquidity and Market Behaviour | `LR-005` | Approved / Written (`LEARNING`) |
+| 05 | Breakouts, False Breakouts, Pullbacks and Retests | — | Planned (Next) |
+| 06 | Trade Planning and Execution | — | Planned |
+| 07 | Risk Management | — | Planned |
+| 08 | Trading Psychology | — | Planned |
+| 09 | Journaling and Strategy Testing | — | Planned |
+| 10 | Responsible Education | — | Planned |
+
+---
 
 ## Module 01 — Trading Foundations and Mathematics
 
-Learning objectives:
-- Understand currency pairs and exchange rates.
-- Understand bid, ask, spread, and pip.
-- Calculate trade distance in pips.
-- Understand lots, position size, and pip value.
-- Calculate risk, reward, and reward-to-risk ratio.
-- Understand break-even and expectancy.
-
-Foundational principle:
-
-A trade's possible profit must never be considered without its
-possible loss and trading costs.
-
-Practical exercise:
-Calculate the pip distance, planned monetary risk, potential
-reward, and reward-to-risk ratio of hypothetical trades.
-
-Evidence status: LEARNING
+- **Learning Record:** `LR-001` (`learning/module-01-foundations.md`)
+- **Evidence Status:** LEARNING (Documented)
+- **Foundational Principle:** A trade's possible profit must never be considered without its possible loss and trading costs.
+- **Learning Objectives:**
+  - Understand currency pairs, exchange rates, bid, ask, spread, and pip definitions (JPY vs. non-JPY).
+  - Calculate stop-loss distance in pips, position size from fixed monetary risk, and reward-to-risk ratio.
+  - Calculate break-even win rate and net expectancy before and after spread, commission, and slippage.
+- **Practical Exercise:** Compare hypothetical strategies across a 20-trade sample, calculating net expectancy and total return after stated trading costs.
 
 ## Module 02 — Market Structure
 
-- Trends, ranges, and transitions.
-- Higher highs and higher lows.
-- Lower highs and lower lows.
-- Swing identification.
-- Break of structure and its limitations.
+- **Learning Record:** `LR-002` (`learning/module-02-market-structure.md`)
+- **Evidence Status:** LEARNING (Documented)
+- **Foundational Principle:** A structural break is contextual evidence, not an automatic entry instruction.
+- **Learning Objectives:**
+  - Distinguish trends, ranges, and transitions using Higher Highs (HH), Higher Lows (HL), Lower Highs (LH), and Lower Lows (LL).
+  - Define swing highs and swing lows consistently without hindsight adjustment.
+  - Distinguish Break of Structure (BOS) from Change of Character (CHoCH) and separate lower-timeframe pullbacks from higher-timeframe reversals.
+- **Practical Exercise:** Evaluate multi-timeframe scenarios (Monthly, H1, M15, M5) to separate directional bias from lower-timeframe confirmation and missed-entry discipline.
 
 ## Module 03 — Support and Resistance
 
-- Price zones rather than assumed exact lines.
-- Previous highs and lows.
-- Repeated reactions.
-- Context and invalidation.
+- **Learning Record:** `LR-003` (`learning/module-03-support-and-resistance.md`)
+- **Evidence Status:** LEARNING (Practical exercise pending verification)
+- **Foundational Principle:** A support or resistance zone is an area to investigate, not an instruction to trade.
+- **Learning Objectives:**
+  - Map historical price zones rather than assuming exact single-price lines.
+  - Identify role reversals (broken support becoming resistance and vice versa).
+  - Distinguish price rejection, acceptance beyond a zone, and break-and-retest behaviour across H1 and M15.
+- **Practical Exercise (Pending):** Select a historical EURUSD chart prior to revealing subsequent price action, mark one support and one resistance zone with supporting swings, and document rejection/acceptance behaviour.
 
 ## Module 04 — Liquidity and Market Behaviour
 
-- Equal highs and equal lows.
-- Liquidity sweep hypotheses.
-- Rejection and recovery.
-- Distinguishing observation from interpretation.
+- **Learning Record:** `LR-005` (`learning/module-04-liquidity-and-market-behaviour.md`; builds on supplementary `LR-004`)
+- **Evidence Status:** LEARNING (Approved — Ready for Documentation)
+- **Foundational Principle:** Observe what price does, separate observation from interpretation, and never double-count correlated chart features.
+- **Learning Objectives:**
+  - Identify inferred buy-side liquidity (BSL), sell-side liquidity (SSL), equal highs (EQH), and equal lows (EQL) while recognizing the limits of retail chart visibility.
+  - Distinguish potential liquidity sweeps from breakouts and failed breakouts without asserting unverified institutional intent.
+  - Evaluate Market Structure Shifts (MSS), retests, and multi-timeframe confluence without double-counting correlated price levels.
+- **Practical Exercise:** Complete the 10-scenario liquidity assessment and retest evaluation, separating observable price events from unverified hypotheses.
 
 ## Module 05 — Breakouts, False Breakouts, Pullbacks and Retests
 
-- Breakout conditions.
-- Candle closes versus wicks.
-- Failed breakouts.
-- Retest behaviour.
-- Continuation and reversal possibilities.
+- **Learning Record:** Planned (`LR-006`)
+- **Evidence Status:** PLANNED
+- **Foundational Principle:** A boundary breach has no meaning until subsequent price behaviour confirms acceptance or failure.
+- **Learning Objectives:**
+  - Define objective criteria for valid breakouts versus wick-only probes and failed breakouts.
+  - Distinguish corrective pullbacks from structural reversals across operational timeframes.
+  - Establish measurable rules for evaluating retest hold versus retest failure.
+- **Practical Exercise:** Classify historical boundary-break events on EURUSD into confirmed breakouts, failed breakouts, or inconclusive noise using pre-defined candle-close criteria.
 
 ## Module 06 — Trade Planning and Execution
 
-- Setup definition.
-- Entry conditions.
-- Stop-loss placement.
-- Take-profit planning.
-- Invalidation.
-- Reasons to avoid a trade.
+- **Learning Record:** Planned (`LR-007`)
+- **Evidence Status:** PLANNED
+- **Foundational Principle:** No trade may be planned without explicit entry, stop-loss, invalidation, and no-trade conditions defined in advance.
+- **Learning Objectives:**
+  - Translate analytical concepts into objective setup, trigger, and invalidation rules.
+  - Separate trade invalidation (stop-loss) from higher-timeframe directional bias invalidation.
+  - Define explicit no-trade filters (spread spikes, major news windows, unclear structure, missed retracements).
+- **Practical Exercise:** Draft three complete pre-trade plans on historical/demo charts—including at least one deliberate "no-trade" pass—before observing outcomes.
 
 ## Module 07 — Risk Management
 
-- Risk per trade.
-- Position sizing.
-- Drawdown.
-- Correlated exposure.
-- Trading costs.
-- Daily and weekly risk limits.
+- **Learning Record:** Planned (`LR-008`)
+- **Evidence Status:** PLANNED
+- **Foundational Principle:** Capital preservation and downside limits precede all profit objectives.
+- **Learning Objectives:**
+  - Enforce fixed fractional risk per trade and account-level daily/weekly drawdown limits.
+  - Account for correlated pair exposure so multiple open trades do not multiply single-theme risk.
+  - Model realistic spread, commission, and slippage impacts across different sessions and position sizes.
+- **Practical Exercise:** Simulate a 30-trade losing and mixed-outcome sequence to measure maximum drawdown and verify adherence to daily/weekly risk caps.
 
 ## Module 08 — Trading Psychology
 
-- Patience and discipline.
-- Fear of missing out.
-- Revenge trading.
-- Overconfidence.
-- Emotional journaling.
+- **Learning Record:** Planned (`LR-009`)
+- **Evidence Status:** PLANNED
+- **Foundational Principle:** Process adherence under uncertainty matters more than the outcome of any single trade.
+- **Learning Objectives:**
+  - Recognize and interrupt Fear of Missing Out (FOMO), revenge trading, hesitation, and post-win overconfidence.
+  - Separate process quality (following rules) from outcome quality (win or loss).
+  - Maintain structured emotional and behavioural notes inside `TRADE-JOURNAL.md` and `LEARNING-JOURNAL.md`.
+- **Practical Exercise:** Review completed demo trade records to tag emotional triggers and verify whether rule deviations occurred after wins, losses, or missed entries.
 
 ## Module 09 — Journaling and Strategy Testing
 
-- Consistent records.
-- Defined testing rules.
-- Sample size.
-- Expectancy and drawdown.
-- In-sample and out-of-sample evaluation.
-- Limitations and uncertainty.
+- **Learning Record:** Planned (`LR-010`)
+- **Evidence Status:** PLANNED
+- **Foundational Principle:** A strategy remains an unverified hypothesis until tested across a sufficient sample with out-of-sample checks and documented failures.
+- **Learning Objectives:**
+  - Log every candidate trade consistently in `TRADE-JOURNAL.md` and track formal hypotheses in `RESEARCH-REGISTER.md`.
+  - Distinguish in-sample rule discovery from out-of-sample evaluation to prevent curve-fitting.
+  - Evaluate sample size, net expectancy, maximum drawdown, and failure modes honestly.
+- **Practical Exercise:** Execute a structured historical and forward demo evaluation of one candidate setup in `STRATEGY-LIBRARY.md` and record complete results—including losses—in `RESEARCH-REGISTER.md`.
 
 ## Module 10 — Responsible Education
 
-- Explaining concepts accurately.
-- Distinguishing evidence from opinion.
-- Protecting personal information.
-- Avoiding misleading performance claims.
-- Publishing educational material responsibly.
+- **Learning Record:** Planned (`LR-011`)
+- **Evidence Status:** PLANNED
+- **Foundational Principle:** Document before teaching; never present hypotheses, personal opinions, or small samples as proven edges.
+- **Learning Objectives:**
+  - Label all educational outputs clearly by evidence status (`LEARNING`, `HYPOTHESIS`, `TESTED`, `VALIDATED`).
+  - Eliminate guaranteed-return framing, signal-selling ambiguity, and cherry-picked chart examples.
+  - Redact personal account identifiers, sensitive credentials, and private data before sharing records.
+- **Practical Exercise:** Audit a draft educational guide against `PUBLICATION-STANDARDS.md` and `CHARTER.md` before clearing it for publication.
 
-## Learning progression
+---
 
-Complete foundational exercises before progressing.
-Record unanswered questions and revisit earlier concepts when
-new evidence challenges an existing understanding.
+## Ongoing Review Rule
+
+Record unresolved questions inside each module's learning record, log testable hypotheses in `RESEARCH-REGISTER.md`, and revisit earlier modules whenever new evidence challenges an existing assumption.

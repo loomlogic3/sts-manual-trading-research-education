@@ -1,46 +1,58 @@
 # Personal Learning Journal
 
-This journal records learning progress, questions, exercises,
-corrections, and changes in understanding.
+Status: ACTIVE
+Initiative: STS Manual Trading Research & Education
+Guiding Principle: Learn before risking; document before teaching.
 
-## Learning record
+This journal records study progress, questions, exercises, corrections, and shifts in understanding. Use `templates/learning-record.md` when creating standalone or new module records.
 
-Record ID:
-Date:
-Module:
-Evidence status: LEARNING
+## Learning Record Summary
 
-### Learning objective
-
-### Concept studied
-
-### My current understanding
-
-### Example
-
-### Questions and uncertainties
-
-### Practical exercise
-
-### Exercise result
-
-### What I learned
-
-### Evidence and references
-
-### Next step
+| Record ID | Date | Module / Topic | Evidence Status | Key Follow-Up |
+| :--- | :--- | :--- | :--- | :--- |
+| `LR-001` | 2026-11-03 | Module 01 — Trading Foundations and Mathematics | `LEARNING` | Standardize cost & expectancy tracking (`RES-004`) |
+| `LR-002` | 2026-11-16 | Module 02 — Market Structure | `LEARNING` | Define swing & BOS/CHoCH rules (`RES-001`) |
+| `LR-003` | 2026-11-16 | Module 03 — Support and Resistance | `LEARNING` | Complete EURUSD zone exercise & zone rules (`RES-002`) |
+| `LR-004` | 2026-11-20 | Supplementary — Volume Profile Foundations | `LEARNING` | Keep subordinate to price action & structure (`LR-005`) |
+| `LR-005` | 2026-12-02 | Module 04 — Liquidity and Market Behaviour | `LEARNING` | Define sweep vs. breakout rules (`RES-003`) & start Module 05 |
 
 ---
 
-Add new records below or maintain separate records using the
-template in templates/learning-record.md.
+## Learning Record Template
+
+- **Record ID:** `LR-XXX`
+- **Date:** `YYYY-MM-DD`
+- **Module:**
+- **Evidence Status:** `LEARNING`
+- **Linked Research IDs:** `RES-XXX`
+
+### Learning Objective
+
+### Concept Studied
+
+### My Current Understanding
+
+### Example
+
+### Questions and Uncertainties
+
+### Practical Exercise
+
+### Exercise Result
+
+### What I Learned
+
+### Evidence and References
+
+### Next Step
+
+---
 
 ## LR-001 — Trading Foundations and Mathematics
 
 Date: 2026-11-03
 Module: 01 — Trading Foundations and Mathematics
 Evidence status: LEARNING
-
 Record: learning/module-01-foundations.md
 
 Progress:
@@ -57,7 +69,6 @@ Next step: Module 02 — Market Structure.
 Date: 2026-11-16
 Module: 02 — Market Structure
 Evidence status: LEARNING
-
 Record: learning/module-02-market-structure.md
 
 Progress:
@@ -70,7 +81,7 @@ Progress:
 - Recognised that missed trades should not lead to impulsive entries.
 
 Outstanding work:
-- Define consistent swing-identification rules.
+- Define consistent swing-identification rules (`RES-001`).
 - Study false structural breaks.
 - Distinguish temporary pullbacks from developing reversals.
 - Define structural and directional invalidation rules.
@@ -82,7 +93,6 @@ Next step: Continue with Module 03 — Support and Resistance.
 Date: 2026-11-16
 Module: 03 — Support and Resistance
 Evidence status: LEARNING
-
 Record: learning/module-03-support-and-resistance.md
 
 Progress:
@@ -95,7 +105,7 @@ Progress:
 - Recorded the learner's existing EURUSD and multi-timeframe methodology preferences.
 
 Outstanding work:
-- Define consistent zone boundaries.
+- Define consistent zone boundaries (`RES-002`).
 - Assess zone quality, age and repeated reactions.
 - Practise distinguishing rejection from acceptance.
 - Define entry and directional invalidation rules.
@@ -108,7 +118,6 @@ Next step: Complete the Module 03 practical exercise before developing or testin
 Date: 2026-11-20
 Module: Supplementary — Volume Profile
 Evidence status: LEARNING
-
 Record: Supplementary study (referenced in LR-005)
 
 Progress:
@@ -123,7 +132,6 @@ Next step: Proceed to Module 04 — Liquidity and Market Behaviour.
 Date: 2026-12-02
 Module: 04 — Liquidity and Market Behaviour
 Evidence status: LEARNING
-
 Record: learning/module-04-liquidity-and-market-behaviour.md
 
 Progress:
@@ -136,9 +144,9 @@ Progress:
 - Documented limitations and unresolved questions requiring further research and testing.
 
 Outstanding work:
-- Develop consistent swing-identification and structural-break rules.
-- Define candle-close and wick criteria.
-- Establish explicit invalidation conditions.
+- Develop consistent swing-identification and structural-break rules (`RES-001`).
+- Define candle-close and wick criteria (`RES-001`, `RES-003`).
+- Establish explicit invalidation conditions (`RES-002`).
 - Conduct historical sampling and forward observation before making strategy claims.
 
 Next step: Module 05 — Breakouts, False Breakouts, Pullbacks and Retests.

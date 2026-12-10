@@ -1,53 +1,61 @@
 # Manual Forex Trade Journal
 
-Record actual trades consistently, including losses and trades
-that did not follow the plan.
+Status: ACTIVE
+Initiative: STS Manual Trading Research & Education
+Guiding Principle: Process over individual trade outcomes; risk management before profit ambitions.
 
-Never use a journal entry alone as proof of strategy performance.
+Record candidate, demo, or forward-test trades consistently—including losses, missed setups, and rule deviations.
 
-## Trade record
+A single journal entry or short series of trades never proves a repeatable strategy edge. Never include personal account numbers, broker credentials, or private financial details.
 
-Trade ID:
-Date and time:
-Instrument:
-Account type:
-Timeframes:
-Direction:
+## Trade Record Template
 
-### Market context
+- **Trade ID:** `TRD-XXX`
+- **Date and Time:** `YYYY-MM-DD HH:MM`
+- **Instrument:**
+- **Session / Environment:** `DEMO` | `FORWARD-TEST` | `REPLAY` | `LIVE`
+- **Timeframes:**
+- **Direction:** `LONG` | `SHORT`
+- **Strategy / Research Ref:** `STRAT-XXX` / `RES-XXX` / `LEARNING`
 
-### Setup conditions
+### Market Context
 
-### Entry reasoning
+### Setup Conditions
 
-### Stop-loss and invalidation
+### Entry Reasoning
 
-### Take-profit reasoning
+### Stop-Loss and Trade Invalidation
 
-### Planned risk
+### Directional Bias Invalidation
 
-### Actual result
+### Take-Profit Reasoning
 
-### Trading costs
+### Planned Risk
+*(Percentage and currency amount risked before entry.)*
 
-Spread:
-Commission:
-Slippage:
-Other costs:
+### Actual Result
+*(Pips, currency P/L, and R-multiple.)*
 
-### Rule adherence
+### Trading Costs
+- **Spread:**
+- **Commission:**
+- **Slippage:**
+- **Other Costs:**
 
-### Screenshot or evidence reference
+### Rule Adherence
+*(Followed plan completely, minor deviation, or rule violation—state why.)*
 
-### What went well?
+### Screenshot or Evidence Reference
 
-### What went wrong?
+### What Went Well?
 
-### Lesson learned
+### What Went Wrong?
 
-### Evidence status
+### Lesson Learned
+
+### Evidence Status
+*(e.g., `LEARNING` exercise or `TESTED` sample record—not standalone proof of edge.)*
 
 ---
 
-Use templates/trade-record.md for individual records.
-Protect account identifiers and personal financial information.
+Use `templates/trade-record.md` for individual records and redact all sensitive account identifiers before sharing or publishing.
