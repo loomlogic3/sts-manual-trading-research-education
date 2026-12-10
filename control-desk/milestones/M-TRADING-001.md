@@ -36,7 +36,7 @@ next_milestone_id: null
 - Risk record reference: RSK-01 (historical reference; no independent risk record was found in the inspected Control Desk tree. Its independent existence remains unconfirmed.)
 - Combined verification/evidence record: VER-01 / EV-01 (one record, indexed as EV-01; no separate VER-01 file is asserted to exist.)
 - Evidence record IDs: EV-01
-- Git checkpoint: Pending (Requires explicit human approval)
+- Git checkpoint: Completed — commit 0487c4b80c213530e4cb30b1ad4e50a1ed2b2c77 on main; pushed to origin/main.
 - Next milestone ID: M-TRADING-002
 
 ### Control health
@@ -48,7 +48,7 @@ next_milestone_id: null
 - Evidence: Validated
 - Verification: Pending
 - Recovery: Validated
-- Git state: Pending
+- Git state: Verified (limited to the Git checkpoint recorded above; broader milestone verification remains pending)
 
 ## Record Reconciliation Note — 2026-12-10
 
@@ -57,6 +57,8 @@ next_milestone_id: null
 - The broader milestone verification therefore remains pending.
 - RSK-01 remains an unresolved historical reference; no independent risk record has been created by this reconciliation.
 - VER-01 / EV-01 remains one combined source record, indexed as EV-01.
+- The Git checkpoint was completed on branch `main` and pushed to `origin/main`: commit `0487c4b80c213530e4cb30b1ad4e50a1ed2b2c77`, message: `chore: initialize manual trading project control desk`.
+- This reconciliation records the Git checkpoint only. It does not close M-TRADING-001 or change the pending status of broader milestone verification.
 
 ## 1. Mission
 
