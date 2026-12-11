@@ -1,35 +1,47 @@
 # Manual Forex Trade Record
 
-Trade ID:
-Date and time:
-Instrument:
-Timeframes:
-Direction:
+- **Trade ID:** `TRD-XXX`
+- **Date and Time:** `YYYY-MM-DD HH:MM`
+- **Instrument:**
+- **Session / Environment:** `DEMO` | `FORWARD-TEST` | `REPLAY` | `LIVE`
+- **Timeframes:**
+- **Direction:** `LONG` | `SHORT`
+- **Strategy / Research Ref:** `STRAT-XXX` / `RES-XXX` / `LEARNING`
 
-## Market context
+## Market Context
 
-## Setup conditions
+## Setup Conditions
 
-## Entry reasoning
+## Entry Reasoning
 
-## Stop-loss and invalidation
+## Stop-Loss and Trade Invalidation
 
-## Take-profit reasoning
+## Directional Bias Invalidation
 
-## Planned risk
+## Take-Profit Reasoning
 
-## Actual result
+## Planned Risk
+*(Percentage and currency amount risked before entry.)*
 
-## Trading costs
+## Actual Result
+*(Pips, currency P/L, and R-multiple.)*
 
-## Rule adherence
+## Trading Costs
+- **Spread:**
+- **Commission:**
+- **Slippage:**
+- **Other Costs:**
 
-## Screenshot or evidence reference
+## Rule Adherence
+*(Followed plan completely, minor deviation, or rule violation—state why.)*
 
-## What went well?
+## Screenshot or Evidence Reference
 
-## What went wrong?
+## What Went Well?
 
-## Lesson learned
+## What Went Wrong?
 
-## Evidence status
+## Lesson Learned
+
+## Evidence Status
+*(e.g., `LEARNING` exercise or `TESTED` sample record—not standalone proof of edge.)*

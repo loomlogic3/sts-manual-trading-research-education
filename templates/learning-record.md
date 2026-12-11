@@ -1,26 +1,27 @@
 # Learning Record
 
-Record ID:
-Date:
-Module:
-Evidence status: LEARNING
+- **Record ID:** `LR-XXX`
+- **Date:** `YYYY-MM-DD`
+- **Module:**
+- **Evidence Status:** `LEARNING`
+- **Linked Research IDs:** `RES-XXX`
 
-## Learning objective
+## Learning Objective
 
-## Concept studied
+## Concept Studied
 
-## My current understanding
+## My Current Understanding
 
 ## Example
 
-## Questions and uncertainties
+## Questions and Uncertainties
 
-## Practical exercise
+## Practical Exercise
 
-## Exercise result
+## Exercise Result
 
-## What I learned
+## What I Learned
 
-## Evidence and references
+## Evidence and References
 
-## Next step
+## Next Step
