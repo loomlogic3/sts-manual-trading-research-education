@@ -1,7 +1,7 @@
 # STS Manual Forex Trading Curriculum
 
 Status: LEARNING  
-Version: 0.5  
+Version: 0.7  
 Initiative: STS Manual Trading Research & Education  
 Guiding Principle: Before you add power, add more control.
 
@@ -30,9 +30,9 @@ No module, exercise, or single trade observation may be treated as proof of prof
 | 05 | Breakouts, False Breakouts, Pullbacks and Retests | `LR-006` | Documented (`LEARNING`) |
 | 06 | Trade Planning and Execution | `LR-007` | Documented (`LEARNING`) |
 | 07 | Risk Management | `LR-008` | Documented (`LEARNING`) |
-| 08 | Trading Psychology | — | Planned (Next) |
-| 09 | Journaling and Strategy Testing | — | Planned |
-| 10 | Responsible Education | — | Planned |
+| 08 | Trading Psychology | `LR-009` | Documented (`LEARNING`) |
+| 09 | Journaling and Strategy Testing | `LR-010` | Documented (`LEARNING`) |
+| 10 | Responsible Education | `LR-011` | Documented (`LEARNING`) |
 
 ---
 
@@ -115,36 +115,36 @@ No module, exercise, or single trade observation may be treated as proof of prof
 
 ## Module 08 — Trading Psychology
 
-- **Learning Record:** Planned (`LR-009`)
-- **Evidence Status:** PLANNED
+- **Learning Record:** `LR-009` (`learning/module-08-trading-psychology.md`; aligned with `TRADE-JOURNAL.md`)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** Process adherence under uncertainty matters more than the outcome of any single trade.
 - **Learning Objectives:**
   - Recognize and interrupt Fear of Missing Out (FOMO), revenge trading, hesitation, and post-win overconfidence.
-  - Separate process quality (following rules) from outcome quality (win or loss).
-  - Maintain structured emotional and behavioural notes inside `TRADE-JOURNAL.md` and `LEARNING-JOURNAL.md`.
-- **Practical Exercise:** Review completed demo trade records to tag emotional triggers and verify whether rule deviations occurred after wins, losses, or missed entries.
+  - Separate process quality (following rules) from outcome quality (win or loss) using a 2x2 evaluation matrix.
+  - Maintain structured emotional and behavioural tags inside `TRADE-JOURNAL.md` and `LEARNING-JOURNAL.md`.
+- **Practical Exercise:** Defined a 4-question behavioural audit protocol to apply across every 10-trade demo/replay journal block.
 
 ## Module 09 — Journaling and Strategy Testing
 
-- **Learning Record:** Planned (`LR-010`)
-- **Evidence Status:** PLANNED
+- **Learning Record:** `LR-010` (`learning/module-09-journaling-and-strategy-testing.md`; aligned with `STRATEGY-LIBRARY.md` and `RESEARCH-REGISTER.md`)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** A strategy remains an unverified hypothesis until tested across a sufficient sample with out-of-sample checks and documented failures.
 - **Learning Objectives:**
   - Log every candidate trade consistently in `TRADE-JOURNAL.md` and track formal hypotheses in `RESEARCH-REGISTER.md`.
-  - Distinguish in-sample rule discovery from out-of-sample evaluation to prevent curve-fitting.
-  - Evaluate sample size, net expectancy, maximum drawdown, and failure modes honestly.
-- **Practical Exercise:** Execute a structured historical and forward demo evaluation of one candidate setup in `STRATEGY-LIBRARY.md` and record complete results—including losses—in `RESEARCH-REGISTER.md`.
+  - Distinguish in-sample rule discovery (~60–70%) from blind out-of-sample evaluation (~30–40%) to prevent curve-fitting.
+  - Evaluate sample size (`N >= 50`), net expectancy after `RES-004` costs, maximum drawdown, and failure modes honestly.
+- **Practical Exercise:** Defined an end-to-end 60-setup (`35` in-sample / `25` out-of-sample) evaluation blueprint for promoting a candidate (`CAND-01` or `CAND-02`) into `STRAT-001`.
 
 ## Module 10 — Responsible Education
 
-- **Learning Record:** Planned (`LR-011`)
-- **Evidence Status:** PLANNED
+- **Learning Record:** `LR-011` (`learning/module-10-responsible-education.md`; aligned with `CHARTER.md` and `PUBLICATION-STANDARDS.md`)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** Document before teaching; never present hypotheses, personal opinions, or small samples as proven edges.
 - **Learning Objectives:**
   - Label all educational outputs clearly by evidence status (`LEARNING`, `HYPOTHESIS`, `TESTED`, `VALIDATED`).
   - Eliminate guaranteed-return framing, signal-selling ambiguity, and cherry-picked chart examples.
   - Redact personal account identifiers, sensitive credentials, and private data before sharing records.
-- **Practical Exercise:** Audit a draft educational guide against `PUBLICATION-STANDARDS.md` and `CHARTER.md` before clearing it for publication.
+- **Practical Exercise:** Codified a 6-point Pre-Publication Control Gate audit checklist aligned with `PUBLICATION-STANDARDS.md` prior to any external release.
 
 ---
 

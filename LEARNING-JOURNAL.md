@@ -17,7 +17,10 @@ This journal records study progress, questions, exercises, corrections, and shif
 | `LR-005` | 2026-12-02 | Module 04 — Liquidity and Market Behaviour | `LEARNING` | Sweep vs. breakout rules locked (`RES-003` v1.0) |
 | `LR-006` | 2026-12-11 | Module 05 — Breakouts, False Breakouts, Pullbacks and Retests | `LEARNING` | Grounded in `RES-001`–`RES-004` v1.0; Control Gate 2 satisfied |
 | `LR-007` | 2026-12-11 | Module 06 — Trade Planning and Execution | `LEARNING` | Pre-trade planning & no-trade veto filters documented |
-| `LR-008` | 2026-12-11 | Module 07 — Risk Management | `LEARNING` | Control Gate 3 satisfied; proceed to Module 08 (`LR-009`) |
+| `LR-008` | 2026-12-11 | Module 07 — Risk Management | `LEARNING` | Control Gate 3 satisfied |
+| `LR-009` | 2026-12-11 | Module 08 — Trading Psychology | `LEARNING` | Process-vs-outcome matrix & behavioural audit protocol documented |
+| `LR-010` | 2026-12-11 | Module 09 — Journaling and Strategy Testing | `LEARNING` | In-sample/out-of-sample `N >= 50` testing protocol documented |
+| `LR-011` | 2026-12-11 | Module 10 — Responsible Education | `LEARNING` | Full 10-module curriculum documented; ready for `STRAT-001` hypothesis design |
 
 ---
 
@@ -190,4 +193,46 @@ Progress:
 - Linked `RES-004` round-turn friction (`2.0` pips) and stop-loss distance to net R-multiple calculations.
 - Completed a 30-trade sequence risk simulation (`1.0%` risk per trade) analyzing drawdown containment, circuit-breaker halts, and recovery asymmetry.
 
-Next step: Control Gate 3 satisfied; proceed to Module 08 (`LR-009` — Trading Psychology) and Module 09 (`LR-010` — Journaling and Strategy Testing).
+Next step: Control Gate 3 satisfied; proceed to Module 08 (`LR-009`) and Module 09 (`LR-010`).
+
+## LR-009 — Trading Psychology
+
+Date: 2026-12-11  
+Module: 08 — Trading Psychology  
+Evidence status: LEARNING  
+Record: learning/module-08-trading-psychology.md  
+
+Progress:
+- Established the 2x2 Process Quality vs. Outcome Quality evaluation matrix so lucky rule violations are flagged rather than rewarded.
+- Defined structural circuit breakers for FOMO, revenge trading, execution hesitation, and post-win overconfidence.
+- Created a 4-question behavioural audit protocol aligned with `TRADE-JOURNAL.md` and `templates/trade-record.md`.
+
+Next step: Module 09 — Journaling and Strategy Testing (`LR-010`).
+
+## LR-010 — Journaling and Strategy Testing
+
+Date: 2026-12-11  
+Module: 09 — Journaling and Strategy Testing  
+Evidence status: LEARNING  
+Record: learning/module-09-journaling-and-strategy-testing.md  
+
+Progress:
+- Codified the strategy promotion lifecycle (`CONCEPT` -> `HYPOTHESIS` -> `TESTED` -> `VALIDATED` / `RETIRED`) in alignment with `STRATEGY-LIBRARY.md`.
+- Established strict in-sample (~60–70%) vs. blind out-of-sample (~30–40%) separation (`N >= 50` setups) and net expectancy formulas after `RES-004` costs.
+- Defined the 4-step evaluation blueprint for promoting `CAND-01` or `CAND-02` into `STRAT-001`.
+
+Next step: Module 10 — Responsible Education (`LR-011`) to complete the 10-module curriculum and close `M-TRADING-004`.
+
+## LR-011 — Responsible Education
+
+Date: 2026-12-11  
+Module: 10 — Responsible Education  
+Evidence status: LEARNING  
+Record: learning/module-10-responsible-education.md  
+
+Progress:
+- Mapped all STS evidence tiers (`LEARNING`, `HYPOTHESIS`, `TESTED`, `VALIDATED`) and publication statuses (`DRAFT`, `APPROVED`, `PUBLISHED`) to `CHARTER.md` and `PUBLICATION-STANDARDS.md`.
+- Codified strict exclusions against return guarantees, signal-selling, hypothetical misrepresentation, and unredacted personal identifiers.
+- Created a 6-point Pre-Publication Control Gate audit checklist (`LR-011`) completing all 10 curriculum modules (`LR-001`–`LR-011`).
+
+Next step: Commit and push `M-TRADING-004` upon explicit human approval, then open `M-TRADING-005` to formalize `STRAT-001` (`HYPOTHESIS` tier).
