@@ -1,7 +1,7 @@
 # Personal Learning Journal
 
-Status: ACTIVE
-Initiative: STS Manual Trading Research & Education
+Status: ACTIVE  
+Initiative: STS Manual Trading Research & Education  
 Guiding Principle: Learn before risking; document before teaching.
 
 This journal records study progress, questions, exercises, corrections, and shifts in understanding. Use `templates/learning-record.md` when creating standalone or new module records.
@@ -12,7 +12,7 @@ This journal records study progress, questions, exercises, corrections, and shif
 | :--- | :--- | :--- | :--- | :--- |
 | `LR-001` | 2026-11-03 | Module 01 — Trading Foundations and Mathematics | `LEARNING` | Standardize cost & expectancy tracking (`RES-004`) |
 | `LR-002` | 2026-11-16 | Module 02 — Market Structure | `LEARNING` | Define swing & BOS/CHoCH rules (`RES-001`) |
-| `LR-003` | 2026-11-16 | Module 03 — Support and Resistance | `LEARNING` | Complete EURUSD zone exercise & zone rules (`RES-002`) |
+| `LR-003` | 2026-11-16 (ex: 2026-12-11) | Module 03 — Support and Resistance | `LEARNING` | Formalize zone & invalidation rules (`RES-002`); update `M-TRADING-001` |
 | `LR-004` | 2026-11-20 | Supplementary — Volume Profile Foundations | `LEARNING` | Keep subordinate to price action & structure (`LR-005`) |
 | `LR-005` | 2026-12-02 | Module 04 — Liquidity and Market Behaviour | `LEARNING` | Define sweep vs. breakout rules (`RES-003`) & start Module 05 |
 
@@ -50,10 +50,10 @@ This journal records study progress, questions, exercises, corrections, and shif
 
 ## LR-001 — Trading Foundations and Mathematics
 
-Date: 2026-11-03
-Module: 01 — Trading Foundations and Mathematics
-Evidence status: LEARNING
-Record: learning/module-01-foundations.md
+Date: 2026-11-03  
+Module: 01 — Trading Foundations and Mathematics  
+Evidence status: LEARNING  
+Record: learning/module-01-foundations.md  
 
 Progress:
 - Studied pips, stop-loss distance and reward-to-risk.
@@ -66,10 +66,10 @@ Next step: Module 02 — Market Structure.
 
 ## LR-002 — Market Structure
 
-Date: 2026-11-16
-Module: 02 — Market Structure
-Evidence status: LEARNING
-Record: learning/module-02-market-structure.md
+Date: 2026-11-16  
+Module: 02 — Market Structure  
+Evidence status: LEARNING  
+Record: learning/module-02-market-structure.md  
 
 Progress:
 - Studied market trends, ranges, swing highs and swing lows.
@@ -90,10 +90,10 @@ Next step: Continue with Module 03 — Support and Resistance.
 
 ## LR-003 — Support and Resistance
 
-Date: 2026-11-16
-Module: 03 — Support and Resistance
-Evidence status: LEARNING
-Record: learning/module-03-support-and-resistance.md
+Date: 2026-11-16 (Practical exercise completed: 2026-12-11)  
+Module: 03 — Support and Resistance  
+Evidence status: LEARNING  
+Record: learning/module-03-support-and-resistance.md  
 
 Progress:
 - Studied support and resistance as zones rather than exact price lines.
@@ -103,22 +103,21 @@ Progress:
 - Connected zone analysis with higher-timeframe bias and lower-timeframe structural confirmation.
 - Identified the importance of not treating a zone touch as an automatic entry signal.
 - Recorded the learner's existing EURUSD and multi-timeframe methodology preferences.
+- Completed the EUR/USD H1/M15/M5 practical zone exercise on 2026-12-11 (`1.09201 – 1.09253` resistance rejection; `1.07895 – 1.07950` support breakdown/acceptance toward `1.07539`).
 
 Outstanding work:
-- Define consistent zone boundaries (`RES-002`).
+- Define consistent zone boundaries and acceptance/rejection criteria (`RES-002`).
 - Assess zone quality, age and repeated reactions.
-- Practise distinguishing rejection from acceptance.
-- Define entry and directional invalidation rules.
-- Complete the historical EURUSD zone-identification exercise.
+- Separate entry invalidation from broader directional invalidation.
 
-Next step: Complete the Module 03 practical exercise before developing or testing support-and-resistance entry rules.
+Next step: Formalize `RES-002` zone/invalidation rules and update `M-TRADING-001` / `EV-01` verification notes.
 
 ## LR-004 — Supplementary Volume Profile Foundations and Practical Application
 
-Date: 2026-11-20
-Module: Supplementary — Volume Profile
-Evidence status: LEARNING
-Record: Supplementary study (referenced in LR-005)
+Date: 2026-11-20  
+Module: Supplementary — Volume Profile  
+Evidence status: LEARNING  
+Record: Supplementary study (referenced in LR-005)  
 
 Progress:
 - Studied supplementary volume profile concepts (Value Area, Point of Control, High and Low Volume Nodes).
@@ -129,10 +128,10 @@ Next step: Proceed to Module 04 — Liquidity and Market Behaviour.
 
 ## LR-005 — Liquidity and Market Behaviour
 
-Date: 2026-12-02
-Module: 04 — Liquidity and Market Behaviour
-Evidence status: LEARNING
-Record: learning/module-04-liquidity-and-market-behaviour.md
+Date: 2026-12-02  
+Module: 04 — Liquidity and Market Behaviour  
+Evidence status: LEARNING  
+Record: learning/module-04-liquidity-and-market-behaviour.md  
 
 Progress:
 - Completed the ten planned lessons on liquidity and market behaviour.

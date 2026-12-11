@@ -10,6 +10,7 @@ This Control Desk administers the human-controlled, evidence-backed 13-stage lif
 
 - `control-desk/milestones/`: Milestone records governing planned work.
 - `control-desk/approvals/`: Human approval records.
+- `control-desk/risks/`: Risk and mitigation records.
 - `control-desk/evidence/`: Verification and observation records.
 - `control-desk/reviews/`: Compliance and method inspection records.
 - `control-desk/historical-inventory.md`: Retroactive inventory of foundational milestones.
