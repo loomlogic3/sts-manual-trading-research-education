@@ -1,7 +1,7 @@
 # STS Manual Forex Trading Curriculum
 
 Status: LEARNING  
-Version: 0.3  
+Version: 0.5  
 Initiative: STS Manual Trading Research & Education  
 Guiding Principle: Before you add power, add more control.
 
@@ -28,9 +28,9 @@ No module, exercise, or single trade observation may be treated as proof of prof
 | Supp. | Volume Profile Foundations (Supplementary) | `LR-004` | Referenced (`LEARNING`) |
 | 04 | Liquidity and Market Behaviour | `LR-005` | Documented (`LEARNING`) |
 | 05 | Breakouts, False Breakouts, Pullbacks and Retests | `LR-006` | Documented (`LEARNING`) |
-| 06 | Trade Planning and Execution | — | Planned (Next) |
-| 07 | Risk Management | — | Planned |
-| 08 | Trading Psychology | — | Planned |
+| 06 | Trade Planning and Execution | `LR-007` | Documented (`LEARNING`) |
+| 07 | Risk Management | `LR-008` | Documented (`LEARNING`) |
+| 08 | Trading Psychology | — | Planned (Next) |
 | 09 | Journaling and Strategy Testing | — | Planned |
 | 10 | Responsible Education | — | Planned |
 
@@ -93,25 +93,25 @@ No module, exercise, or single trade observation may be treated as proof of prof
 
 ## Module 06 — Trade Planning and Execution
 
-- **Learning Record:** Planned (`LR-007`)
-- **Evidence Status:** PLANNED
+- **Learning Record:** `LR-007` (`learning/module-06-trade-planning-and-execution.md`; aligned with `STRATEGY-LIBRARY.md` and `TRADE-JOURNAL.md`)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** No trade may be planned without explicit entry, stop-loss, invalidation, and no-trade conditions defined in advance.
 - **Learning Objectives:**
-  - Translate analytical concepts into objective setup, trigger, and invalidation rules.
-  - Separate trade invalidation (stop-loss) from higher-timeframe directional bias invalidation.
-  - Define explicit no-trade filters (spread spikes, major news windows, unclear structure, missed retracements).
-- **Practical Exercise:** Draft three complete pre-trade plans on historical/demo charts—including at least one deliberate "no-trade" pass—before observing outcomes.
+  - Translate analytical concepts into objective setup, trigger, and invalidation rules (`RES-001`–`RES-004`).
+  - Separate trade invalidation (stop-loss) from higher-timeframe directional bias invalidation (`RES-002`).
+  - Define explicit no-trade filters (spread spikes, major news windows, rollover hours, sub-8-pip stops, missed retracements).
+- **Practical Exercise (Completed):** Drafted three complete EUR/USD pre-trade plans (`PLAN-EX-01`, `PLAN-EX-02`, and deliberate `NO-TRADE` pass `PLAN-EX-03`) enforcing `RES-001`–`RES-004` rules.
 
 ## Module 07 — Risk Management
 
-- **Learning Record:** Planned (`LR-008`)
-- **Evidence Status:** PLANNED
+- **Learning Record:** `LR-008` (`learning/module-07-risk-management.md`; grounded in `RES-004`)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** Capital preservation and downside limits precede all profit objectives.
 - **Learning Objectives:**
-  - Enforce fixed fractional risk per trade and account-level daily/weekly drawdown limits.
-  - Account for correlated pair exposure so multiple open trades do not multiply single-theme risk.
-  - Model realistic spread, commission, and slippage impacts across different sessions and position sizes.
-- **Practical Exercise:** Simulate a 30-trade losing and mixed-outcome sequence to measure maximum drawdown and verify adherence to daily/weekly risk caps.
+  - Enforce fixed fractional risk per trade and account-level daily (`2.0%`) / weekly (`5.0%`) drawdown caps.
+  - Account for correlated pair exposure (`<= 1.5%` aggregate common-currency risk) so multiple open trades do not multiply single-theme risk.
+  - Model realistic spread, commission, and slippage impacts (`RES-004`) across sessions and position sizes.
+- **Practical Exercise (Completed):** Evaluated a 30-trade sequence simulation (`1.0%` fixed fractional risk) to analyze drawdown containment, circuit-breaker stops, and recovery asymmetry.
 
 ## Module 08 — Trading Psychology
 

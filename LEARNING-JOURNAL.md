@@ -15,7 +15,9 @@ This journal records study progress, questions, exercises, corrections, and shif
 | `LR-003` | 2026-11-16 (ex: 2026-12-11) | Module 03 — Support and Resistance | `LEARNING` | Exercise completed; zone & invalidation rules locked (`RES-002` v1.0) |
 | `LR-004` | 2026-11-20 | Supplementary — Volume Profile Foundations | `LEARNING` | Kept subordinate to price action & structure (`LR-005`) |
 | `LR-005` | 2026-12-02 | Module 04 — Liquidity and Market Behaviour | `LEARNING` | Sweep vs. breakout rules locked (`RES-003` v1.0) |
-| `LR-006` | 2026-12-11 | Module 05 — Breakouts, False Breakouts, Pullbacks and Retests | `LEARNING` | Proceed to Module 06 Trade Planning (`LR-007`) under Control Gate 2 |
+| `LR-006` | 2026-12-11 | Module 05 — Breakouts, False Breakouts, Pullbacks and Retests | `LEARNING` | Grounded in `RES-001`–`RES-004` v1.0; Control Gate 2 satisfied |
+| `LR-007` | 2026-12-11 | Module 06 — Trade Planning and Execution | `LEARNING` | Pre-trade planning & no-trade veto filters documented |
+| `LR-008` | 2026-12-11 | Module 07 — Risk Management | `LEARNING` | Control Gate 3 satisfied; proceed to Module 08 (`LR-009`) |
 
 ---
 
@@ -160,3 +162,32 @@ Outstanding work:
 - Log 6 blind-replay EUR/USD boundary-break classifications under the Module 05 exercise framework during Module 09 audit preparation.
 
 Next step: Module 06 — Trade Planning and Execution (`LR-007`) under Control Gate 2.
+
+## LR-007 — Trade Planning and Execution
+
+Date: 2026-12-11  
+Module: 06 — Trade Planning and Execution  
+Evidence status: LEARNING  
+Record: learning/module-06-trade-planning-and-execution.md  
+
+Progress:
+- Defined the 5 mandatory pre-trade plan components (Higher-Timeframe Context, Setup Conditions, Entry Trigger, Dual Invalidation Rules, and Mandatory No-Trade Filters).
+- Codified explicit veto filters enforcing `RES-001`–`RES-004` (`07:00–17:00 UTC` session window, `<= 1.5`-pip spread cap, red-folder news blackout, `>= 8.0`-pip stop-loss guardrail, and anti-chasing / non-double-counting rules).
+- Completed 3 structured EUR/USD pre-trade plans (`PLAN-EX-01` resistance rejection short, `PLAN-EX-02` support break-and-retest short, and `PLAN-EX-03` deliberate `NO-TRADE` pass during rollover/sub-minimum stop conditions).
+- Mapped pre-trade plan fields one-to-one with `STRATEGY-LIBRARY.md` and `templates/trade-record.md`.
+
+Next step: Module 07 — Risk Management (`LR-008`) to complete Control Gate 3 (`Planning -> Testing`).
+
+## LR-008 — Risk Management
+
+Date: 2026-12-11  
+Module: 07 — Risk Management  
+Evidence status: LEARNING  
+Record: learning/module-07-risk-management.md  
+
+Progress:
+- Defined fixed fractional position sizing formulas, daily (`2.0%`) and weekly (`5.0%`) drawdown circuit breakers, and common-currency correlation risk caps (`<= 1.5%`).
+- Linked `RES-004` round-turn friction (`2.0` pips) and stop-loss distance to net R-multiple calculations.
+- Completed a 30-trade sequence risk simulation (`1.0%` risk per trade) analyzing drawdown containment, circuit-breaker halts, and recovery asymmetry.
+
+Next step: Control Gate 3 satisfied; proceed to Module 08 (`LR-009` — Trading Psychology) and Module 09 (`LR-010` — Journaling and Strategy Testing).
