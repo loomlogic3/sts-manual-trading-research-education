@@ -10,11 +10,12 @@ This journal records study progress, questions, exercises, corrections, and shif
 
 | Record ID | Date | Module / Topic | Evidence Status | Key Follow-Up |
 | :--- | :--- | :--- | :--- | :--- |
-| `LR-001` | 2026-11-03 | Module 01 — Trading Foundations and Mathematics | `LEARNING` | Standardize cost & expectancy tracking (`RES-004`) |
-| `LR-002` | 2026-11-16 | Module 02 — Market Structure | `LEARNING` | Define swing & BOS/CHoCH rules (`RES-001`) |
-| `LR-003` | 2026-11-16 (ex: 2026-12-11) | Module 03 — Support and Resistance | `LEARNING` | Formalize zone & invalidation rules (`RES-002`); update `M-TRADING-001` |
-| `LR-004` | 2026-11-20 | Supplementary — Volume Profile Foundations | `LEARNING` | Keep subordinate to price action & structure (`LR-005`) |
-| `LR-005` | 2026-12-02 | Module 04 — Liquidity and Market Behaviour | `LEARNING` | Define sweep vs. breakout rules (`RES-003`) & start Module 05 |
+| `LR-001` | 2026-11-03 | Module 01 — Trading Foundations and Mathematics | `LEARNING` | Cost & expectancy rules locked (`RES-004` v1.0) |
+| `LR-002` | 2026-11-16 | Module 02 — Market Structure | `LEARNING` | Swing & BOS/CHoCH rules locked (`RES-001` v1.0) |
+| `LR-003` | 2026-11-16 (ex: 2026-12-11) | Module 03 — Support and Resistance | `LEARNING` | Exercise completed; zone & invalidation rules locked (`RES-002` v1.0) |
+| `LR-004` | 2026-11-20 | Supplementary — Volume Profile Foundations | `LEARNING` | Kept subordinate to price action & structure (`LR-005`) |
+| `LR-005` | 2026-12-02 | Module 04 — Liquidity and Market Behaviour | `LEARNING` | Sweep vs. breakout rules locked (`RES-003` v1.0) |
+| `LR-006` | 2026-12-11 | Module 05 — Breakouts, False Breakouts, Pullbacks and Retests | `LEARNING` | Proceed to Module 06 Trade Planning (`LR-007`) under Control Gate 2 |
 
 ---
 
@@ -81,10 +82,7 @@ Progress:
 - Recognised that missed trades should not lead to impulsive entries.
 
 Outstanding work:
-- Define consistent swing-identification rules (`RES-001`).
-- Study false structural breaks.
-- Distinguish temporary pullbacks from developing reversals.
-- Define structural and directional invalidation rules.
+- Baseline `N=2` swing and body-close BOS/CHoCH rules locked in `RES-001` v1.0 (`2026-12-11`); deterministic `N >= 50` sampling remains ahead.
 
 Next step: Continue with Module 03 — Support and Resistance.
 
@@ -106,11 +104,9 @@ Progress:
 - Completed the EUR/USD H1/M15/M5 practical zone exercise on 2026-12-11 (`1.09201 – 1.09253` resistance rejection; `1.07895 – 1.07950` support breakdown/acceptance toward `1.07539`).
 
 Outstanding work:
-- Define consistent zone boundaries and acceptance/rejection criteria (`RES-002`).
-- Assess zone quality, age and repeated reactions.
-- Separate entry invalidation from broader directional invalidation.
+- Baseline body-to-wick zone, acceptance/rejection, 50% retracement, and dual invalidation rules locked in `RES-002` v1.0 (`2026-12-11`); prospective blind sampling remains ahead.
 
-Next step: Formalize `RES-002` zone/invalidation rules and update `M-TRADING-001` / `EV-01` verification notes.
+Next step: Proceed to Module 04 and Module 05 using `RES-002` v1.0 definitions.
 
 ## LR-004 — Supplementary Volume Profile Foundations and Practical Application
 
@@ -143,9 +139,24 @@ Progress:
 - Documented limitations and unresolved questions requiring further research and testing.
 
 Outstanding work:
-- Develop consistent swing-identification and structural-break rules (`RES-001`).
-- Define candle-close and wick criteria (`RES-001`, `RES-003`).
-- Establish explicit invalidation conditions (`RES-002`).
-- Conduct historical sampling and forward observation before making strategy claims.
+- Baseline sweep vs. failed breakout and non-double-counting rules locked in `RES-003` v1.0 (`2026-12-11`); empirical testing remains ahead.
 
-Next step: Module 05 — Breakouts, False Breakouts, Pullbacks and Retests.
+Next step: Module 05 — Breakouts, False Breakouts, Pullbacks and Retests (`LR-006`).
+
+## LR-006 — Breakouts, False Breakouts, Pullbacks and Retests
+
+Date: 2026-12-11  
+Module: 05 — Breakouts, False Breakouts, Pullbacks and Retests  
+Evidence status: LEARNING  
+Record: learning/module-05-breakouts-and-retests.md  
+
+Progress:
+- Grounded breakout, false-breakout, and sweep classifications in the locked `RES-001`–`RES-004` v1.0 definitions.
+- Established the three-way boundary excursion taxonomy: Liquidity Sweep & Reclaim (`1–3` bars), Failed Breakout (`4–8` bars without follow-through), and Confirmed Breakout (sustained acceptance).
+- Separated corrective pullbacks (preserving the protected higher-timeframe `HL`/`LH`) from structural reversals (`CHoCH`).
+- Defined retest hold vs. retest failure criteria and mapped worked examples to the `LR-003` EUR/USD zones.
+
+Outstanding work:
+- Log 6 blind-replay EUR/USD boundary-break classifications under the Module 05 exercise framework during Module 09 audit preparation.
+
+Next step: Module 06 — Trade Planning and Execution (`LR-007`) under Control Gate 2.

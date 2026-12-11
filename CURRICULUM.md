@@ -1,8 +1,8 @@
 # STS Manual Forex Trading Curriculum
 
-Status: LEARNING
-Version: 0.2
-Initiative: STS Manual Trading Research & Education
+Status: LEARNING  
+Version: 0.3  
+Initiative: STS Manual Trading Research & Education  
 Guiding Principle: Before you add power, add more control.
 
 ## Learning Approach & Progression Gates
@@ -24,11 +24,11 @@ No module, exercise, or single trade observation may be treated as proof of prof
 | :--- | :--- | :--- | :--- |
 | 01 | Trading Foundations and Mathematics | `LR-001` | Documented (`LEARNING`) |
 | 02 | Market Structure | `LR-002` | Documented (`LEARNING`) |
-| 03 | Support and Resistance | `LR-003` | Exercise Pending (`LEARNING`) |
+| 03 | Support and Resistance | `LR-003` | Exercise Completed (`LEARNING`) |
 | Supp. | Volume Profile Foundations (Supplementary) | `LR-004` | Referenced (`LEARNING`) |
-| 04 | Liquidity and Market Behaviour | `LR-005` | Approved / Written (`LEARNING`) |
-| 05 | Breakouts, False Breakouts, Pullbacks and Retests | — | Planned (Next) |
-| 06 | Trade Planning and Execution | — | Planned |
+| 04 | Liquidity and Market Behaviour | `LR-005` | Documented (`LEARNING`) |
+| 05 | Breakouts, False Breakouts, Pullbacks and Retests | `LR-006` | Documented (`LEARNING`) |
+| 06 | Trade Planning and Execution | — | Planned (Next) |
 | 07 | Risk Management | — | Planned |
 | 08 | Trading Psychology | — | Planned |
 | 09 | Journaling and Strategy Testing | — | Planned |
@@ -61,18 +61,18 @@ No module, exercise, or single trade observation may be treated as proof of prof
 ## Module 03 — Support and Resistance
 
 - **Learning Record:** `LR-003` (`learning/module-03-support-and-resistance.md`)
-- **Evidence Status:** LEARNING (Practical exercise pending verification)
+- **Evidence Status:** LEARNING (Practical exercise completed and verified on `2026-12-11` under `EV-01` Check 3)
 - **Foundational Principle:** A support or resistance zone is an area to investigate, not an instruction to trade.
 - **Learning Objectives:**
   - Map historical price zones rather than assuming exact single-price lines.
   - Identify role reversals (broken support becoming resistance and vice versa).
   - Distinguish price rejection, acceptance beyond a zone, and break-and-retest behaviour across H1 and M15.
-- **Practical Exercise (Pending):** Select a historical EURUSD chart prior to revealing subsequent price action, mark one support and one resistance zone with supporting swings, and document rejection/acceptance behaviour.
+- **Practical Exercise (Completed):** Marked H1 support (`1.07895 – 1.07950`) and resistance (`1.09201 – 1.09253`) zones on EUR/USD and documented rejection vs. acceptance/breakdown across H1, M15, and M5.
 
 ## Module 04 — Liquidity and Market Behaviour
 
 - **Learning Record:** `LR-005` (`learning/module-04-liquidity-and-market-behaviour.md`; builds on supplementary `LR-004`)
-- **Evidence Status:** LEARNING (Approved — Ready for Documentation)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** Observe what price does, separate observation from interpretation, and never double-count correlated chart features.
 - **Learning Objectives:**
   - Identify inferred buy-side liquidity (BSL), sell-side liquidity (SSL), equal highs (EQH), and equal lows (EQL) while recognizing the limits of retail chart visibility.
@@ -82,14 +82,14 @@ No module, exercise, or single trade observation may be treated as proof of prof
 
 ## Module 05 — Breakouts, False Breakouts, Pullbacks and Retests
 
-- **Learning Record:** Planned (`LR-006`)
-- **Evidence Status:** PLANNED
+- **Learning Record:** `LR-006` (`learning/module-05-breakouts-and-retests.md`; grounded in `RES-001`–`RES-004`)
+- **Evidence Status:** LEARNING (Documented)
 - **Foundational Principle:** A boundary breach has no meaning until subsequent price behaviour confirms acceptance or failure.
 - **Learning Objectives:**
-  - Define objective criteria for valid breakouts versus wick-only probes and failed breakouts.
+  - Define objective criteria for valid breakouts versus wick-only probes and failed breakouts (`RES-001`–`RES-003`).
   - Distinguish corrective pullbacks from structural reversals across operational timeframes.
   - Establish measurable rules for evaluating retest hold versus retest failure.
-- **Practical Exercise:** Classify historical boundary-break events on EURUSD into confirmed breakouts, failed breakouts, or inconclusive noise using pre-defined candle-close criteria.
+- **Practical Exercise:** Classify historical boundary-break events on EURUSD into confirmed breakouts, failed breakouts, or liquidity sweeps using pre-defined candle-close criteria (`RES-001`–`RES-004`).
 
 ## Module 06 — Trade Planning and Execution
 
