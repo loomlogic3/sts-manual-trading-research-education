@@ -320,7 +320,9 @@ Requiring both a `>= 50%` retracement and an M15 body-close trigger may filter o
 Locked in `STRAT-001` v0.1 and `RES-001`–`RES-004` v1.0 (`2026-12-11`); zero parameter changes permitted mid-sample.
 
 #### Data Source and Period
-To be specified prior to bar-by-bar replay start (exact EUR/USD feed, UTC clock check, in-sample range for `35` setups, and held-out out-of-sample range for `25` setups).
+- **Instrument & Feed:** EUR/USD spot CFD/FX chart normalized strictly to **UTC** (`07:00 – 17:00 UTC` active window; `21:00 – 23:00 UTC` rollover excluded).
+- **In-Sample Discovery Window (`N = 35` target setups):** `2025-01-02 07:00 UTC` to `2025-12-31 17:00 UTC` (sequential bar-by-bar blind replay).
+- **Out-of-Sample Blind Validation Window (`N = 25` target setups):** `2026-01-02 07:00 UTC` to `2026-11-30 17:00 UTC` (held out completely until all `35` in-sample setups are logged and audited).
 
 #### Sample Size
 `0` (`HYPOTHESIS` stage; target `N = 60` qualifying setups: `35` in-sample + `25` out-of-sample).
