@@ -294,3 +294,51 @@ Baseline cost and net expectancy accounting rules v1.0 locked.
 
 #### Next Research Step
 Enforce v1.0 cost and stop-loss friction guardrails on all future candidate strategies (`STRAT-001` onward) and Module 05 (`LR-006`) risk examples.
+
+---
+
+### RES-005 — Empirical Evaluation of STRAT-001 v0.1 (H1 Trend Continuation Pullback into Structural Zone)
+
+- **Research ID:** `RES-005`
+- **Date Opened:** `2026-12-11` (Rules v0.1 locked: `2026-12-11`)
+- **Question:** Does `STRAT-001` v0.1 achieve net expectancy of at least `+0.20R` after `2.0`-pip round-turn friction across in-sample (`N = 35`) and blind out-of-sample (`N = 25`) EUR/USD windows?
+- **Instrument:** EUR/USD
+- **Timeframes:** Monthly/Weekly (macro filter), H1 (bias & zone), M15 (trigger & stop), M5 (optional refinement `>= 8.0` pips)
+- **Evidence Status:** `HYPOTHESIS`
+- **Linked Records:** `LR-001`–`LR-011`, `RES-001`–`RES-004`, `STRAT-001`
+
+#### Observation
+In `LR-002` and `LR-003`, waiting for higher-timeframe directional alignment (`BOS`) and an H1 zone reaction avoided premature entries on raw zone touches, while `LR-001` showed that transaction costs materially reduce tight-stop expectancy.
+
+#### Hypothesis
+Enforcing `STRAT-001` v0.1 rules (`RES-001`–`RES-004` v1.0) during `07:00 – 17:00 UTC` with a minimum `8.0`-pip stop and `2.0`-pip round-turn cost deduction will yield net expectancy of at least `+0.20R` and peak-to-trough drawdown of `10.0%` or less over `N = 60` setups (`35` in-sample / `25` out-of-sample).
+
+#### Alternative Explanations
+Requiring both a `>= 50%` retracement and an M15 body-close trigger may filter out fast trend continuations, or `2.0`-pip friction on `8.0–12.0`-pip stops (`0.17R–0.25R` per trade) may offset structural gains.
+
+#### Rules Defined Before Testing (v0.1)
+Locked in `STRAT-001` v0.1 and `RES-001`–`RES-004` v1.0 (`2026-12-11`); zero parameter changes permitted mid-sample.
+
+#### Data Source and Period
+To be specified prior to bar-by-bar replay start (exact EUR/USD feed, UTC clock check, in-sample range for `35` setups, and held-out out-of-sample range for `25` setups).
+
+#### Sample Size
+`0` (`HYPOTHESIS` stage; target `N = 60` qualifying setups: `35` in-sample + `25` out-of-sample).
+
+#### Testing Procedure
+Advance H1/M15 charts bar-by-bar in blind replay during `07:00 – 17:00 UTC`, log every qualifying setup (`TRD-001` through `TRD-060`) plus `NO-TRADE` filter vetoes, and compute gross R, net R after `2.0`-pip friction, win rate, max drawdown, and rule adherence separately for in-sample and out-of-sample blocks.
+
+#### Results
+Not yet tested (`HYPOTHESIS`).
+
+#### Trading Costs Considered
+`2.0` pips round-turn friction per trade (`1.0` pip spread + `0.7` pip commission equivalent + `0.3` pip slippage) per `RES-004` v1.0.
+
+#### Limitations and Possible Bias
+Historical replay cannot replicate live emotional hesitation (`LR-009`) or extreme macro news slippage spikes; `N = 60` is a bounded initial validation sample.
+
+#### Conclusion
+`STRAT-001` v0.1 and `RES-005` are specified at `HYPOTHESIS` tier (`Sample Size: 0`), ready for your first `TRD-001` replay/demo log once you select your EUR/USD data window.
+
+#### Next Research Step
+Pick your EUR/USD in-sample and out-of-sample date windows and log your first `TRD-001` trade record.
